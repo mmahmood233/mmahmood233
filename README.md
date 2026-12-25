@@ -13,6 +13,16 @@ I'm a full-stack developer in Bahrain. I build web and mobile apps, and I like w
 | [rt](https://github.com/mmahmood233/rt) | CPU ray tracer with hand-written maths | Rust |
 | [social-network](https://github.com/mmahmood233/social-network) | Social network with groups, events and live chat. Team project | Go, Next.js |
 
+<p>
+  <a href="https://github.com/mmahmood233/Wajba"><img src="https://raw.githubusercontent.com/mmahmood233/Wajba/main/docs/screenshots/restaurant.png" alt="Wajba restaurant screen" height="330"></a>
+  <a href="https://github.com/mmahmood233/chess"><img src="https://raw.githubusercontent.com/mmahmood233/chess/main/docs/screenshots/game.png" alt="A multiplayer chess game" height="330"></a>
+  <a href="https://github.com/mmahmood233/stock-market"><img src="https://raw.githubusercontent.com/mmahmood233/stock-market/main/docs/screenshots/market.png" alt="Stock market simulator" height="330"></a>
+</p>
+<p>
+  <a href="https://github.com/mmahmood233/Channels-by-STC"><img src="https://raw.githubusercontent.com/mmahmood233/Channels-by-STC/main/docs/screenshots/dashboard.png" alt="Channels by STC dashboard" width="410"></a>
+  <a href="https://github.com/mmahmood233/rt"><img src="https://raw.githubusercontent.com/mmahmood233/rt/main/docs/scene3.png" alt="Ray traced scene" width="350"></a>
+</p>
+
 ## More
 
 - **Mobile:** [secure-messenger](https://github.com/mmahmood233/secure-messenger), [stock-market](https://github.com/mmahmood233/stock-market), [sky-map](https://github.com/mmahmood233/sky-map), [2048](https://github.com/mmahmood233/twenty-forty-eight)
